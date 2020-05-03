@@ -3,7 +3,7 @@
 
 Before installing any pack, it is recommended to remove any previously installed version. This is so there are no errors when importing a new version. Unfortunately this cannot be done in-game and must be done from the file explorer.
 
-1. You have to open the file explorer first, then you need to go to     `C:\Users\User\AppData\Local\Packages\Microsoft.MinecraftUWP_xxxxxxxxxxxxx\LocalState\games\com.mojang\skin_packs
+1. You have to open the file explorer first, then you need to go to `C:\Users\User\AppData\Local\Packages\Microsoft.MinecraftUWP_xxxxxxxxxxxxx\LocalState\games\com.mojang\skin_packs`
 2. Then you have to locate the skin pack folder and then delete it
 
 ### Installation

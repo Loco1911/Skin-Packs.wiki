@@ -1,5 +1,5 @@
-**The pack currently has 573 skins**
-
+**The pack currently has 622 skins**
+## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)
 * Agent 13 (Sharaon Carter)
@@ -577,3 +577,54 @@
 * Yondu
 * Zombie Venom
 * Zombie Venom (Secret Wars)
+### Update 1.2
+
+* Abilisk
+* Adam Warlock (Alt 1)
+* Agent Venom (Alt 1)
+* Angel (X-Men Apocalypse)
+* Ant-Man (Classic Suit)
+* Ant-Man (MCU Ant-Man And The WASP)
+* Ant-Man (MCU Avengers Endgame)
+* Ant-Man (Scott Lang) (Alt 1)
+* Black Bolt (Alt 1)
+* Black Panther (Alt 1) (MCU Avengers Civil War)
+* Black Panther (Alt 2) (MCU Avengers Civil War)
+* Black Panther (Alt 2)
+* Black Panther (Alt 3)
+* Black Widow (Alt 2)
+* Cable (Alt 1) (MCU Deadpool 2)
+* Captain America (Alt 1) (MCU Avengers Endgame)
+* Captain America (Alt 2)
+* Captain America (Classic Suit)
+* Captain America (Damaged) (Alt 1) (MCU Avengers Endgame)
+* Captain America (Damaged) (MCU Avengers Endgame)
+* Captain America (MCU Avengers Infinity War)
+* Captain America (MCU Captain America First Avenger)
+* Captain America (MCU Captain America The Winter Solider)
+* Captain America (Without Helmet)
+* Captain Marvel (Alt 1)
+* Captain Marvel (Alt 2)
+* Cloak (Tyrone Johnson)
+* Crossbones (Alt 1)
+* Crossbones
+* Cyber Carnage (Alt 1)
+* Cyber Carnage
+* Dagger (Tandy Bowen)
+* Daredevil (Alt 1)
+* Daredevil (Training Suit)
+* Daredevil Noir
+* Daredevil
+* Deadpool (Howard The Duck)
+* Deadpool (X-Men Suit)
+* Deadpool Noir
+* Deadpool
+* Iron Man (Mark 85) (Alt 1) (MCU Avengers Endgame)
+* Quantum Realm Suit (MCU Avengers Endgame)
+* Spiderman (Anti Ock Suit)
+* Thanos Farmer (Alt 1) (MCU Avengers Endgame)
+* Thor Odinson (Alt 1) (MCU Avengers Endgame)
+* Tony Stark (MCU Avengers Infinity War)
+* Tony Stark With Stones (Mark 85) (Alt 1) (MCU Avengers Endgame)
+* Winter Soldier (Bucky Barnes) (MCU Avengers Civil War)
+* Wolverine (Classic Suit)

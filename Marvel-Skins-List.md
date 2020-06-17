@@ -1,4 +1,4 @@
-**The pack currently has 671 skins**
+**The pack currently has 668 skins**
 ## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)

@@ -1,4 +1,4 @@
-**The pack currently has 622 skins**
+**The pack currently has 671 skins**
 ## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)
@@ -577,8 +577,8 @@
 * Yondu
 * Zombie Venom
 * Zombie Venom (Secret Wars)
-### Update 1.2
 
+## Update 1.2
 * Abilisk
 * Adam Warlock (Alt 1)
 * Agent Venom (Alt 1)
@@ -628,3 +628,53 @@
 * Tony Stark With Stones (Mark 85) (Alt 1) (MCU Avengers Endgame)
 * Winter Soldier (Bucky Barnes) (MCU Avengers Civil War)
 * Wolverine (Classic Suit)
+## Update 1.3
+* Captain Marvel (Mar-Vell)
+* Doctor Doom
+* Doctor Strange (Stephen Strange) (Alt 1)
+* Domino (MCU Deadpool 2)
+* Drax The Destroyer (Alt 1)
+* Drax The Destroyer
+* Erik Killmonger (MCU Black Panther)
+* Everett K. Ross (MCU Avengers Civil War)
+* Fantastic Four (Protector Suit)
+* Gamora (Guardians of the Galaxy) (Alt 1)
+* Ghost (MCU Ant-Man And The WASP)
+* Golden Jaguar (Erik Killmonger) (MCU Black Panther)
+* Green Goblin (Classic)
+* Gwenpool (Gwen) (Alt 1)
+* Hawkeye (Classic) (Alt 1)
+* Hawkeye (Classic) (Alt 2)
+* Hulk (MCU The Avengers)
+* Human Torch (MCU Fant4stic)
+* Invisible Woman (MCU Fant4stic)
+* Iron Fist (All-New, All-Different) (Alt 1)
+* Iron Fist (Classic) (Alt 1)
+* Iron Fist (Daniel Rand) (MCU Iron Fist)
+* Iron Fist (Daniel Rand) (Without Suit) (MCU Iron Fist)
+* Iron Man (Classic)
+* Iron Man (Mark 1) (Alt 2)
+* Iron Man (Mark 7) (Alt 1)
+* Iron Man (Mark 47) (Alt 1)
+* Iron Man (Mark 48)
+* Iron Man (Without Helmet) (Tony Stark)
+* Iron Man With Stones (Mark 85)
+* Iron Spider (Peter Parker) (MCU Avengers Infinity War)
+* Iron Spider (Without helmet) (Peter Parker) (MCU Avengers Infinity War)
+* Jessica Jones (MCU Jessica Jones)
+* Logan (Damaged)
+* Loki (MCU Avengers Infinity War)
+* Luke Cage (Classic)
+* Luke Cage
+* Magneto (Erik Lehnsherr)
+* Magneto
+* Mantis (MCU Guardians of the Galaxy 2)
+* Mister Negative (Martin Li) (Alt 1)
+* Mister Negative (Martin Li)
+* Mr. Fantastic (MCU Fant4stic)
+* Mysterio (MCU Spiderman Far From Home)
+* Mysterio (Without Helmet) (MCU Spiderman Far From Home)
+* Professor Hulk (MCU Avengers Endgame)
+* Purple Man (Zebediah Killgrave) (MCU Jessica Jones)
+* Spiderman (Future Foundation)
+* Spiderman (Peter Parker) (MCU Spiderman Homecoming)

@@ -1,4 +1,4 @@
-**The pack currently has 668 skins**
+**The pack currently has 718 skins**
 ## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)
@@ -678,3 +678,54 @@
 * Purple Man (Zebediah Killgrave) (MCU Jessica Jones)
 * Spiderman (Future Foundation)
 * Spiderman (Peter Parker) (MCU Spiderman Homecoming)
+## Update 1.4.1
+* Angel (Alt 1)
+* Black Panther (Alt 4)
+* Black Widow (Alt 3)
+* Black Widow (Alt 4)
+* Captain America (Alt 3)
+* Captain Marvel (Alt 3)
+* Cyclops (Alt 1)
+* Daredevil (Alt 2)
+* Darkhawk
+* Deadpool (Alt 1)
+* Doctor Doom (Alt 1)
+* Ghost Rider (Alt 1)
+* Green Goblin (Alt 1)
+* Hawkeye (Alt 1)
+* Hope Summers
+* Hulk (Alt 1)
+* Hulk (MCU The Incredible Hulk)
+* Human Torch (Alt 1)
+* Iceman (Alt 1)
+* Invisible Woman (Alt 1)
+* Iron Man (Alt 1)
+* Iron Man (Alt 2)
+* Iron Man (The Invincible Iron Man)
+* Iron Rescue (Pepper Pots) (MCU Avengers Endgame) (Alt 1)
+* Jean Grey (Phoenix) (Alt 1)
+* Juggernaut
+* Loki (Alt 2)
+* Loki (MCU The Avengers)
+* Magneto (Alt 1)
+* Migthy Thor
+* Moon Knight (Alt 1)
+* Mr. Fantastic (Alt 1)
+* Nebula (MCU Avengers Endgame) (Alt 1)
+* Nova (Sam Alexander) (Alt 1)
+* Nova Corps (Suit) (Alt 1)
+* Nova Corps (Suit)
+* Odín Borson
+* Okoye (MCU Avengers Endgame)
+* Scarlet Witch (Wanda Maximoff) (Alt 2)
+* Spiderman (Alt 1)
+* Spiderman (Alt 2)
+* Spiderman (Ben Reilly) (Alt 2)
+* The Beast (Alt 2)
+* The Thing (Alt 1)
+* Thor (Alt 1)
+* Thor (MCU Avengers Infinity War)
+* Thor (Powered) (MCU Thor Ragnarok) (Alt 1)
+* Venom (Alt 1)
+* Vision (Alt 2)
+* Wolverine (Alt 1)

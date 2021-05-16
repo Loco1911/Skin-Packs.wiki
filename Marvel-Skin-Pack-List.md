@@ -1,4 +1,4 @@
-**The pack currently has 780 skins**
+**The pack currently has 830 skins**
 ## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)
@@ -792,3 +792,56 @@
 * Vulture (Alt 2)
 * Vulture (Alt 3)
 * World War Hulk
+## Update 1.6:
+* Ant-Man (Scott Lang) (Alt 2)
+* Black Panther (Alt 3) (MCU Avengers Civil War)
+* Black Panther (Alt 5)
+* Black Widow (Natasha Romanoff) (Alt 1)
+* Daredevil (Alt 3)
+* Deadpool (Alt 2)
+* Deadpool With Infinity Gauntlet (Custom T-Shirt) (Wade Winston)
+* Doctor Strange (Stephen Strange) (Alt 2)
+* Ghost Rider (Robbie Reyes) (Alt 1)
+* Ghost Rider (Robbie Reyes) (Alt 2)
+* Girl with Captain Marvel Hoodie
+* Hulk (Alt 3)
+* Mantis (MCU Guardians of the Galaxy 2) (Alt 1)
+* Marvel Skin Pack 16mcpack
+* Ms. Marvel (Kamala Khan) (Alt 1)
+* Odín Borson
+* Old Man Logan
+* Old Man Professor X
+* Pandapool
+* Peter Parker
+* Proxima Midnight (Alt 1)
+* Punisher (MCU The Punisher) (Alt 1)
+* Punisher (MCU The Punisher)
+* Punisher Noir
+* Quick Silver (Alt 1)
+* Quick Silver
+* Radioactive Man (Chen Lu)
+* Rescue (Pepper Potts)
+* Revealer (Zenzi Glow)
+* Rhino
+* Riot
+* Rocket Raccoon
+* Rogue (Anna Marie) (Alt 1)
+* Ronin (Clint Barton) (Masked)
+* Ronin (Clint Barton)
+* Sandman
+* Scarlet Spider (Ben Reilly) (Alt 3)
+* Scarlet Witch (Wanda Maximoff) (Alt 3)
+* Sentry
+* Shuri (MCU Avengers Infinity War)
+* Sketch (Alt 1)
+* Sketch
+* Spider Gwen (Gwen Stacy) (Alt 1)
+* Spiderman (Miles Morales) (Alt 1)
+* Spiderman 2099 (Miguel O'hara) (Alt 4)
+* Star Lord (Peter Quill) (Alt 2) (Masked)
+* Star Lord (Peter Quill) (Alt 2)
+* Star Lord (Peter Quill) (Alt 3)
+* Star Lord
+* Thanos (Alt 1)
+* Wanda Maximoff
+* Wolverine (Alt 2)

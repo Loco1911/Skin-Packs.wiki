@@ -1,4 +1,4 @@
-**The pack currently has 913 skins**
+**The pack currently has 1001 skins!**
 ## Version 1.0
 * Adam Warlock
 * Adam Warlock (Him)
@@ -927,5 +927,96 @@
 * Wolverine (Brown Suit)
 * Wolverine (Logan)  (MCU X-Men Days Of Future Past)
 * Wolverine (Tom Hardy) (Fantasy)
-* X-23 (Laura Kinney)
+* X-23 (Laura Kinney) (Alt 1)
 * Yondu (Alt 1)
+### Update 1.8
+* Absorbing Man (Alt 1)
+* Absorbing Man (Carl Creel) (MCU Agents Of S.H.I.E.L.D)
+* Absorbing Man
+* Agent Venom (Alt 2)
+* Agent Venom (Guardians Of The Galaxy)
+* America Chavez
+* Ancient Venom
+* Angel (Warren Kenneth Worthington III) (Alt 1)
+* Anti Venom (Alt 2)
+* Arachno-Man
+* Att Lass (MCU Captain Marvel)
+* Baby Groot (MCU Guardians Of The Galaxy 2)
+* Baby Spider
+* Black Panther (Alt 7)
+* Black Panther (MCU Avengers Infinity War)
+* Black Widow (Natasha Romanoff) (MCU Avengers Infinity War)
+* Black Widow 2099 (Tania) (Secret Wars
+* Black Widow
+* Blade (Eric Brooks) (Alt 1)
+* Blue Marvel (Adam Bernard Brashear)
+* Bullseye (Lester Benjamin Poindexter)
+* Bullseye (Secret Wars)
+* Captain America (Falcon) (Sam Wilsom) (Alt 1) (MCU Falcon And The Winter Soldier)
+* Captain America (Falcon) (Sam Wilsom) (MCU Falcon And The Winter Soldier)
+* Captain America (Secret Wars)
+* Captain America (Steve Rogers) (MCU Avengers Endgame)
+* Captain America (Steve Rogers) (MCU Avengers Infinty War)
+* Captain Italy (Umberto Landi)
+* Captain Marvel (All-New, All-Different)
+* Captain Marvel (Avengers Asemble)
+* Captain Marvel (Carol Danvers) (Custom Hair)
+* Captain Marvel (Carol Danvers) (Grunge Suit) (MCU Captain Marvel)
+* Captain Marvel (Carol Danvers) (MCU Captain Marvel)
+* Captain Marvel (Carol Danvers) (Renegade) (MCU Captain Marvel)
+* Captain Marvel (Kree Suit) (Alt 1) (MCU Captain Marvel)
+* Captain Thanos (What If...)
+* Carnage U.S.A
+* Carnage
+* Champion
+* Charles Xavier
+* Clea
+* Crossbones (Brock Rumlow) (MCU Avengers Civil War)
+* Cull Obsidian (MCU Avengers Infinity War)
+* Daredevil (Alt 1) (All-New, All-Different)
+* Deadpool (Bad Days)
+* Deadpool (Venom Symbiote)
+* Death
+* Doctor Strange (Stephen Strange) (MCU Avengers Infinity War)
+* Drax The Destroyer (Alt 2)
+* Dreadpool
+* Electro
+* Emma Frost
+* Evil Deadpool
+* Falcon (Avengers Assemble)
+* Falcon (Sam Wilson) (MCU Avengers Infinity War)
+* Falcon (Sam Wilson) (MCU Falcon And the Winter Soldier)
+* Firestar
+* Flash Thompson (Agent Of Cosmos)
+* Forbush Man (Irving Forbush)
+* Galactus
+* Gamora (MCU Avengers Infinity War)
+* Ghost (Alt 1) (MCU Ant-Man And The WASP)
+* Gwenpool (Gwen) (Alt 2)
+* Gwenpool (Gwen) (Unmasked)
+* Hulk (Bruce Banner) (MCU Avengers Endgame)
+* Hulkbuster (Mark II) (MCU Avengers Infinity War)
+* Hulkbuster Armor (MCU Avengers Age Of Ultron)
+* Iron Man (Damaged Suit) (MCU Avengers Infinity War)
+* Iron Man (Mark 50) (Alt 2)
+* Iron Man (Mark 50) (Alt 3)
+* Iron Spider (Peter Parker) (Alt 1) (MCU Avengers Infinity War)
+* Iron Spider (Without helmet) (Peter Parker) (Alt 1) (MCU Avengers Infinity War)
+* Outriders (MCU Avengers Infinity War)
+* Punisher (Alt 2) (MCU The Punisher)
+* Quantum Realm Suit (Alt 1) (MCU Avengers Endgame)
+* Rhody (MCU Avengers Infinity War)
+* Ronin (Clint Barton) (MCU Avengers Endgame)
+* Scarlet Witch (Wanda Maximoff) (MCU Avengers Infinity War)
+* Spiderman (Death) (MCU Avengers Infinity War)
+* Spiderman (Earth X)
+* Star Lord (Peter Quill) (MCU Avengers Infinity War)
+* Thanos (Alt 2)
+* Thor (MCU Avengers Infinity War) (Alt 2)
+* Thor (MCU Avengers Infinity War) (Alt 3)
+* Tony Stark (Alt 1) (MCU Avengers Infinity War)
+* Tony Stark (Alt 2) (MCU Avengers Infinity War)
+* War Machine (Rhody) (MCU Avengers Civil War)
+* Wiccan
+* Winter Soldier (Bucky Barnes) (MCU Falcon And The Winter Soldier)
+* Winter Soldier (Bucky Barns) (MCU Avengers Infinty War)
